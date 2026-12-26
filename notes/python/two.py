@@ -55,23 +55,55 @@
 # if c < 0:
 #     print("Brr! It's cold in here!")  
 
-temp = float(input("Temperature in Celsius: "))
-rain = str(input("Will it rain?: "))
-if rain == "yes":
-    print("Don't forget your umbrella!")
-if temp >= 20:
-    print("Wear jeans and a T-shirt")
-if 20 > temp >= 10:
-    print("Wear jeans and a T-shirt")
-    print("I recommend a jumper as well")
-if 10 > temp >= 5:
-    print("Wear jeans and a T-shirt")
-    print("I recommend a jumper as well")
-    print("Take a jacket with you")
-if temp < 5:
-    print("Wear jeans and a T-shirt")
-    print("I recommend a jumper as well")
-    print("Take a jacket with you")
-    print("Make it a warm coat, actually")
-    print("I think gloves are in order")
+# temp = float(input("Temperature in Celsius: "))
+# rain = str(input("Will it rain?: "))
+# if rain == "yes":
+#     print("Don't forget your umbrella!")
+# if temp >= 20:
+#     print("Wear jeans and a T-shirt")
+# if 20 > temp >= 10:
+#     print("Wear jeans and a T-shirt")
+#     print("I recommend a jumper as well")
+# if 10 > temp >= 5:
+#     print("Wear jeans and a T-shirt")
+#     print("I recommend a jumper as well")
+#     print("Take a jacket with you")
+# if temp < 5:
+#     print("Wear jeans and a T-shirt")
+#     print("I recommend a jumper as well")
+#     print("Take a jacket with you")
+#     print("Make it a warm coat, actually")
+#     print("I think gloves are in order")
+
+
+# number = int(input("Please type in a number: "))
+# if number>100:
+#     print("The number was greater than one hundred")
+#     number = number - 100
+#     print("Now its value has decreased by one hundred")
+#     print("Its value is now", number)
+#     print(number,"must be my lucky number!")
+# else:
+#     print(number,"must be my lucky number!")
+# print("Have a nice day!")
+
+# x = float(input("Please type in a number: "))
+# print ("Integer part:",int(x))
+# print ("Decimal part:",(x-int(x)))
+
+# if 6/3 == 0b10:
+#     print(True)
+# else:
+#     print("try another way")
+
+# name1=(input("Name of the person: "))
+# age1=(int(input(f"age of {name1}: ")))
+# name2=(input("Name of the person: "))
+# age2=(int(input(f"age of {name2}: ")))
+# if age1>age2:
+#     print(f"The elder is {name1}")
+# elif age2>age1:
+#     print(f"The elder is {name2}")
+# else:
+#     print(f"{name1} and {name2} are the same age")
 
