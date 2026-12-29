@@ -107,3 +107,117 @@
 # else:
 #     print(f"{name1} and {name2} are the same age")
 
+
+# while True:
+#     number = int(input("Please type in a number, -1 to quit: "))
+#     if number == -1:
+#         break
+
+#     print(number ** 2)
+
+# print("Thanks and bye!")
+
+# while True:
+#     print("hi")
+#     ans = input("Shall we continue? ")
+#     if ans == "no":
+#         print("okay then")
+#         break
+
+# from math import sqrt
+# # Write your solution here
+# while True:
+#     n = int(input("Please type in a number: "))
+#     if n < 0:
+#         print("Invalid number")
+#         break
+#     elif n == 0:
+#         print("Exiting...")
+#         break
+#     else:
+#         print(sqrt(n))
+
+# number = 5
+# print("Countdown!")
+# while True:
+#   print(number)
+#   number = number - 1
+#   if number == 0:
+#     break
+
+# print("Now!")
+# pas = input("Password: ")
+# while True:    
+#     pas_rep = input("Repeat password: ")
+#     if pas == pas_rep:
+#         print("User account created!")
+#         break
+#     else:
+#         print("They do not match!")
+
+# attempts = 0
+# pwd = "4321" 
+# while True:    
+#     pin = input("PIN: ")
+#     attempts = attempts + 1
+#     if pwd == pin and attempts == 1 :
+#         print("Correct! It only took you one single attempt!")
+#         break
+#     elif pwd == pin and attempts != 1 :
+#         print(f"Correct! It took you {attempts} attempts")
+#         break
+#     else:
+#         print("Wrong")
+
+
+# year = int (input("Year:"))
+# year1 = year
+# while True:
+#     year = year + 1
+#     if year % 4 == 0 and year % 100 != 0 or year % 400 ==0:
+#         year2 = year
+#         print(f"The next leap year after {year1} is {year2}")
+#         break
+
+
+
+    
+
+# print('Please type in integer numbers. Type in 0 to finish.')
+# while True:
+#     x=int(input("Number:"))
+
+# story = ""
+# last_word = ""
+# while True:
+#     word = str(input("Please type in a word: "))
+#     if word == "end" or word == last_word:
+#         print(story)
+#         break
+#     story = story + word + " "
+#     last_word = word
+
+total = 0
+attempts = 0
+num_positive = 0
+num_negative = 0
+avg = 0
+while True:
+    num = int(input("Number:"))
+    if num == 0:
+
+        break
+    attempts = attempts + 1
+    if num < 0:
+        num_negative = num_negative + 1
+    elif num > 0:
+        num_positive = num_positive + 1
+    total = total + num
+    avg = total/attempts
+
+    print("Please type in integer numbers. Type in 0 to finish.")
+    print(f"Numbers typed in {attempts}")
+    print(f"The sum of the numbers is {total}")
+    print(f"The mean of the numbers is {avg}")
+    print(f"Positive numbers {num_positive}")
+    print(f"Negative numbers {num_negative}")
